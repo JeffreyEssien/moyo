@@ -10,8 +10,8 @@ const Interlude: React.FC<InterludeProps> = ({ onComplete }) => {
     const [showText, setShowText] = useState(false);
     const [showSecondLine, setShowSecondLine] = useState(false);
 
-    const mainText = "Excellence…";
-    const secondLine = "There's something I've wanted to ask you";
+    const mainText = "Moyo…";
+    const secondLine = "There's something my heart has been wanting to ask you for a while now.";
 
     // Start text after initial fade in
     useEffect(() => {

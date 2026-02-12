@@ -181,7 +181,7 @@ const Proposal: React.FC = () => {
                         animate={{ opacity: 1, y: 0 }}
                         transition={{ delay: 0.8 }}
                     >
-                        I'm so happy you said yes, <span className="text-rose-200">Excellence</span>
+                        You just made me the happiest person alive, <span className="text-rose-200">Moyo</span>.<br />I'm so happy you said yes.
                     </motion.p>
 
                     {/* Bouncing hearts row */}

@@ -9,31 +9,33 @@ interface MemoryLaneProps {
 const memories = [
     {
         id: 1,
-        title: "The Times You Smiled at Me",
-        text: "I remember the moment so clearly... my heart skipped a beat.",
-        date: "Where it all began",
-        video: "/11D9379D-C5A8-4D86-9D1C-9745F11BF360.MP4"
+        title: "The Way You Smile at Me",
+        text: "Moyo, when I think of you I feel a calm, a certain peace… and I thank God for you.",
+        date: "Where everything began",
+        video: "/Video Playback.mp4"
     },
     {
         id: 2,
-        title: "Our Long Conversations",
-        text: "Hours felt like minutes when I was talking with you. Literally",
+        title: "Our Endless Conversations",
+        text: "Every time we talk, I find myself longing for the next conversation before this one even ends.",
         date: "Every word mattered",
-        video: "/6D10F21B-4C07-40B1-A2EF-611B45A4C25A.MP4"
+        video: "/IMG_5788.mp4"
     },
     {
         id: 3,
         title: "The Quiet Comfort",
-        text: "Sometimes we didn't need words. Just being near you was enough.",
-        date: "Peaceful moments",
-        video: "/C43A2996-1F7A-4251-B7D0-351D0FCC6C84.MP4"
+        text: "Sometimes we didn't need words at all. Just being close to you felt safe, warm… like home.",
+        date: "Peace in your presence",
+        img: "/IMG_3478.jpg",
+        position: "center 20%"
     },
     {
         id: 4,
         title: "The Moment I Knew",
-        text: "That's when I realized... you were the one I'd been waiting for.",
+        text: "For every moment we share, I know… you weren't just special to me. You were the one my heart had been waiting for.",
         date: "Everything changed",
-        img: "/IMG_2836.JPG"
+        img: "/IMG_2718.jpeg",
+        position: "center 25%"
     }
 ];
 
@@ -172,7 +174,10 @@ const MemoryLane: React.FC<MemoryLaneProps> = ({ onComplete }) => {
                             src={memories[currentIndex].img}
                             alt="Memory"
                             className="w-full h-full object-cover"
-                            style={{ filter: 'blur(12px) saturate(0.6) sepia(0.1)' }}
+                            style={{
+                                filter: 'blur(12px) saturate(0.6) sepia(0.1)',
+                                objectPosition: (memories[currentIndex] as any).position || 'center'
+                            }}
                         />
                     )}
                     <div className="absolute inset-0 bg-gradient-to-t from-[#151218] via-[#151218]/60 to-[#151218]/40" />
@@ -232,7 +237,10 @@ const MemoryLane: React.FC<MemoryLaneProps> = ({ onComplete }) => {
                                             src={memories[currentIndex].img}
                                             alt={memories[currentIndex].title}
                                             className="w-full h-full object-cover"
-                                            style={{ filter: 'saturate(0.85) contrast(1.05)' }}
+                                            style={{
+                                                filter: 'saturate(0.85) contrast(1.05)',
+                                                objectPosition: (memories[currentIndex] as any).position || 'center'
+                                            }}
                                         />
                                     )}
                                 </div>

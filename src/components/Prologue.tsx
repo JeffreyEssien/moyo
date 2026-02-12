@@ -24,8 +24,8 @@ const Prologue: React.FC<PrologueProps> = ({ onComplete }) => {
 
     const dust = useMemo(() => generateDust(30), []);
 
-    const mainText = "Hi Excellence,"
-    const subtitle = "I have something for you";
+    const mainText = "Hi Moyo,"
+    const subtitle = "I've been keeping something special just for you.";
 
     // Start text after initial fade in
     useEffect(() => {

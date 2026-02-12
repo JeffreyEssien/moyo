@@ -298,8 +298,8 @@ const Envelope: React.FC<EnvelopeProps> = ({ onOpen, onPlayMusic }) => {
                         initial={{ opacity: 0, y: 0, scale: 0.92 }}
                         animate={isOpened ? {
                             opacity: [0, 1, 1],
-                            y: [0, -260, 40],
-                            scale: [0.92, 1, 1.12],
+                            y: [0, -280, 30],
+                            scale: [0.92, 1, 1.4],
                             zIndex: [0, 10, 100],
                         } : {
                             opacity: 0,
@@ -351,17 +351,17 @@ const Envelope: React.FC<EnvelopeProps> = ({ onOpen, onPlayMusic }) => {
                                 </p>
 
                                 <h2
-                                    className="text-3xl md:text-5xl text-amber-800/90 leading-tight"
+                                    className="text-2xl md:text-4xl text-amber-800/90 leading-tight"
                                     style={{ fontFamily: "'Alex Brush', cursive" }}
                                 >
-                                    Excellence
+                                    Moyo
                                 </h2>
 
                                 <p
-                                    className="text-sm md:text-lg text-stone-600/80 leading-relaxed max-w-[280px] md:max-w-[340px] italic"
+                                    className="text-[10px] md:text-sm text-stone-600/80 leading-relaxed max-w-[300px] md:max-w-[380px] italic"
                                     style={{ fontFamily: "'Cormorant Garamond', serif", fontWeight: 400 }}
                                 >
-                                    Seemingly ordinary moments became extraordinary<br />the day you walked into my life
+                                    I know I don't always say this, maybe not nearly enough, but you truly mean so much to me. What we have isn't something I ever want to treat casually. I appreciate you deeply, and I care about you more than words sometimes know how to express.
                                 </p>
 
                                 {/* Decorative bottom line */}
