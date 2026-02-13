@@ -10,7 +10,7 @@ const EMAIL_CONFIG = {
     SERVICE_ID: 'service_gsahihe',   // Replace this
     TEMPLATE_ID: 'template_xo5av7v', // Replace this
     PUBLIC_KEY: 'CVboVK5D7Ix5j2GWr',            // Replace this
-    TO_EMAIL: 'jeffreye306@gmail.com'
+    TO_EMAIL: 'mrsamoladapo@gmail.com'
 };
 
 export const useEmail = () => {
@@ -22,7 +22,7 @@ export const useEmail = () => {
 
         const templateParams = {
             to_email: EMAIL_CONFIG.TO_EMAIL,
-            message: 'She said YES! ❤️ The proposal was accepted.',
+            message: 'Moyo said YES! ❤️ The proposal was accepted.',
             date: new Date().toLocaleDateString(),
             time: new Date().toLocaleTimeString(),
             device_info: navigator.userAgent
